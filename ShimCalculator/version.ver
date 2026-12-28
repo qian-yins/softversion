@@ -1,8 +1,8 @@
 {
-  "EncryptedData": "0oHMcLCzer/MEOIbcN3ob3anVUb5Zq6It7rQHvPG24mnFrJoonHA0ZnIrxbyZhnqL0JYbHT1Jz9oE7NI9hCebI85/ZVwQHhp3jWHp7YBSLSbmjOBOTymUCGTgZnN2talbenmJmmEI+VMtyfMlUAqeBYPKvk2SSlJGyOdizk4+SwK7abcNt7whsW0eTaZQO0ZJUk88/oWGJRA99I2G31kMYwtYGfHdd//M35NRejwaPsCqpa51InqHt8/2gSUyc1bKr3MN2Ar3yRBaCTBne8Z8VeX5FRqyPfjOwOe4ejeOYrmcMn8ovvjaObku1tz5hAG",
-  "Signature": "GPXg6sBdzxy7GF7euk7Cmn1tEUD2Ga/y++PWYJfPsYv697dTqGuWaEjfGbAwU8vacsYXUUIAVWi/eZjaJMezQj527cz7fYHWdOJA6uZF9F6AHS2n3rG1cbo6p92UeabF",
+  "EncryptedData": "0oHMcLCzer/MEOIbcN3ob3anVUb5Zq6It7rQHvPG24mnFrJoonHA0ZnIrxbyZhnqIKtoP+HNoIDimtitE4FMIEyRCIB6tS4mNHIBGg45m3I+8KJs6bSpteHj46TsXzRtDhusmaZNoQ3BeXNK6yypeyN5bUv0XgwkxDrIFx9Y4STFmrDfFIMiZaBqe/F7Rc1mzoCMH1aC9kw5ZHGND3CMvx8GrGN9X6hjzAMF2+NsSofSBWQLEHsoLRar9eeLsUD9cq8LpvIVGDD5lshAftZtaTXwGYadOKuLWFPPlMXYBZt1ncozCJeTrZOJv93aowxP",
+  "Signature": "UqMqdpBG+UzEv9Vg5b4l0K+S+dWBJ8RaGJV5aZlKp/FTb8Wgg5eqRgY1kAS6os7UMbIcCiZpobYrd2PvKdD1k9bf4KOahKwx6afp3R2LBin7QtlgQ+63MX+EX5MNoOak",
   "DownloadUrls": [
-    "https://gitee.com/freeki/softversion/raw/master/ShimCalculator_Hybrid/zzb-ShimCalculator.zip",
-    "https://raw.githubusercontent.com/qian-yins/softversion/master/ShimCalculator_Hybrid/zzb-ShimCalculator.zip"
+    "https://gitee.com/freeki/softversion/raw/master/ShimCalculator/zzb-ShimCalculator.zip",
+    "https://raw.githubusercontent.com/qian-yins/softversion/master/ShimCalculator/zzb-ShimCalculator.zip"
   ]
 }
